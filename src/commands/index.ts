@@ -1,0 +1,15 @@
+export const commands = [
+  "about",
+  "skills",
+  "projects",
+  "experience",
+  "education",
+  "certifications",
+  "resume",
+  "github",
+  "linkedin",
+  "contact",
+  "help",
+  "clear",
+  "theme",
+];
